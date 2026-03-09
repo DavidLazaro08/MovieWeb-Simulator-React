@@ -1,0 +1,20 @@
+.menu-top {
+  display: flex;
+  align-items: center;
+  width: 100%;
+
+  &__logo {
+    display: flex;
+    flex-shrink: 0;
+    margin-right: 40px;
+
+    svg {
+      width: 40px;
+    }
+  }
+
+  &__menu {
+    flex: 1;
+    min-width: 0;
+  }
+}

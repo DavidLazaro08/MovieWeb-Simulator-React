@@ -1,0 +1,39 @@
+.movie-catalog {
+  width: 100%;
+  margin-top: 25px;
+  padding: 0 40px;
+
+  &__item {
+    display: flex !important;
+    justify-content: center !important;
+  }
+
+  &__link {
+    display: block;
+    width: 100%;
+    max-width: 240px;
+  }
+
+  .ant-card {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .ant-card-cover {
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  .ant-card-meta-title {
+    text-align: center !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
